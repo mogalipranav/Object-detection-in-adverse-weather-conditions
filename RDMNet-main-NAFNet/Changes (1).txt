@@ -1,0 +1,45 @@
+in requirements 
+torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu118
+
+scipy
+numpy
+matplotlib
+opencv-python
+tqdm
+Pillow
+h5py
+pandas
+pyyaml
+requests
+seaborn
+
+
+
+in train.py
+dataset_dir = r'/content/drive/MyDrive/Our_dataset'
+os.environ["CUDA_VISIBLE_DEVICES"] = '1' change to '0'
+
+in get_map.py
+dataset_dir = r'/content/drive/MyDrive/Our_dataset'
+    text_path = r"./Our_dataset/VOC_Haze/ImageSets/Main/test.txt"
+    degrade_dir = r"./Our_dataset/VOC_Haze/test/HazyImages"
+    annotation_dir = r"./Our_dataset/VOC_Haze/test/Annotations"
+  
+ text_path = r"/content/drive/MyDrive/Our_dataset/VOC_Haze/ImageSets/Main/test.txt"
+    degrade_dir = r"/content/drive/MyDrive/Our_dataset/VOC_Haze/test/HazyImages"
+    annotation_dir = r"/content/drive/MyDrive/Our_dataset/VOC_Haze/test/Annotations"
+    
+
+
+in yolo.py
+model_path = update to model path in logs directary
+"model_path": r'/content/drive/MyDrive/RDMNet-main/logs/ep010-loss1.962-val_loss1.817.pth',
+        
+
+in predict.py
+mode = 'predict'
+    dir_origin_path = r"/content/drive/MyDrive/test_images"
+    dir_save_path = r"/content/drive/MyDrive/predictions"
+
+
+

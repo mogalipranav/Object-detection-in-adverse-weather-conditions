@@ -1,0 +1,11 @@
+scipy
+numpy
+matplotlib
+opencv-python
+tqdm
+Pillow
+h5py
+pandas
+pyyaml
+requests
+seaborn
